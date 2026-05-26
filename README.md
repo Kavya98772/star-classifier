@@ -74,3 +74,4 @@ pip install -r requirements.txt
 
 jupyter notebook notebooks/star\_classifier.ipynb
 
+Hugging face link: https://huggingface.co/spaces/Kavya987/star_classifier
